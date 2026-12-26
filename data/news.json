@@ -1,8 +1,554 @@
 {
-  "japan": [],
-  "brazil": [],
-  "france": [],
-  "germany": [],
-  "spain": [],
-  "worldcup": []
+  "japan": [
+    {
+      "title": "日程・結果│FIFAワールドカップ2026｜SAMURAI BLUE｜日本代表｜JFA.jp",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSdTY4TGFXUkZnS3NMaXF5ZmxNcFpDWUlRaUlwWGdjYUNoc2txc0JnbTJMSzJ0SXdZZ1Q1TnRPN3AxSjFVX0oxTTd6VHZrVzdmNENHRGU5VG9OVXJRY0ZYaVlQY3N2ellreVJ1cWZB?oc=5",
+      "pubDate": "Wed, 20 May 2026 04:12:32 GMT",
+      "source": "JFA"
+    },
+    {
+      "title": "日程・結果｜FIFA U-17ワールドカップカタール2026",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOFVoTzVnYnNkVmVYV3Q4UHltSzV4bFFsbk55RkltZzEtb1hxRlRianNXQzVoSGNwWnoxdFY5cFB0QWRHQUczMWhtRHBsb21GTWdHWlhNQUZtMzZTWkpxVmpaalpkQTRBc3JHV3BPUW1PMFRtcE9hY2xLZGttRXhPTA?oc=5",
+      "pubDate": "Wed, 04 Nov 2026 13:19:31 GMT",
+      "source": "JFA"
+    },
+    {
+      "title": "2026年テレビ視聴率ランキング、W杯日本代表戦が上位を席巻！ 全国推計視聴人数でも1・2位に（サッカーキング）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53Zm9hYmJCbG9EemJqR1VqaGd4MzVjX29TbWZmbjNqTkVHQkZOeHlaSlFLR0hqeWNtVFNRNmItRmFCODNONzhCSkx5Y0tEaS1KYlJ0YjliU1F0eklPZlpwYXJHVldLcXNaR1BBc1FZX1ZQMS1QeElkaFMyOU5CR1k?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "source": "Yahoo!ニュース"
+    },
+    {
+      "title": "サッカー日本代表のW杯中継が『VIVANT』最終回を上回る！ 全国推計視聴人数で1、2位を独占（フットボールチャンネル）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4V002cW9kNGxocV91RlBkd2FwaTVoZUFLdnFSZVdfZDdyaHJiaGFlOHBJcXVhOEFYcTlWZEx6S1luZGxNWUxCam9SSUxFdU5NMVhBNnFici1xVi1SNE94eGFuLWdkUlkyZjVkbkQ1VVdCUWpTZFJ2dkhIZVZPTk0?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "source": "Yahoo!ニュース"
+    },
+    {
+      "title": "サッカー日本代表FIFAワールドカップ2026 「最高の景色」への挑戦 ONE CREATURE 2nd Leg 2026年11月20日（金）公開決定！",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GaHdxWWlKTjFudGZrbXRuOGpvRlJpTUR2RFk5NTI5UUQwUTZ1RnlRaUpUSjNudnpBNEZEbzVzeUlGbk1xN21DdmlBSlVLQ0hOelFaSjluR3ZyQkZGNWROWGllelRYel90emYzYVRtQmhSWXg0?oc=5",
+      "pubDate": "Tue, 13 Oct 2026 06:29:23 GMT",
+      "source": "東映株式会社"
+    },
+    {
+      "title": "【ライブ速報】サッカー日本代表vsスウェーデン丨スタメン・ゴール・スコア経過／W杯2026",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbExSVlg0RzdCVXhVeGgzNnRhOGZza3ZFWDFmSXBKQ25QbUd4eU8xUWdSdTYzcUgzZ2x5a0lRaFlLLUhhQnRKOFNWSk1QazYwdzJXaERTV0hGX0VwOGVRRkhaeXhDSW1SY2ZEaUZmYWptcnU5V2h3SjMzaGdhM203ZTQ0WQ?oc=5",
+      "pubDate": "Thu, 25 Jun 2026 07:00:00 GMT",
+      "source": "Olympics"
+    },
+    {
+      "title": "ワールドカップヒストリー｜JFA.jp｜公益財団法人日本サッカー協会",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wTVBraDl6NUlLVGM2UjFoell0NzhCWHRUNWg0cWhOQ2NySnV3SlBBbi04MlI4OVZNQms4RGVqVkRIWktXWHlmSlM5Rm9MSlpNTUZNNWFNUTZ6cDNQQnM0a1JlWQ?oc=5",
+      "pubDate": "Thu, 24 Sep 2026 05:15:54 GMT",
+      "source": "JFA"
+    },
+    {
+      "title": "日本代表関係者の発言は冗談なのか？韓国皮肉「我々は日韓W杯で達成」",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90TWtqcS1aSGQ3aG9rR2NxeGJvYkdMVzBhNmh4cEludHJyUW01RlFjdklYVzNtVUlhMGxvOEN0OXFDXzVubWRNbGc5Vjlscld1NjNlSjEwVG1BeW51cDI3Sg?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 21:22:00 GMT",
+      "source": "Football Tribe"
+    },
+    {
+      "title": "感動・興奮！ミラノ五輪にアジア大会、サッカーW杯やドラゴンズ…2026年「ドデスカ＋」スポーツ名場面",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VcWlKejRiZ1ZGTnJCck80SjNqc3V6Q1ZjNE5ySHJ3UFQ5czJrT2VsVzRuTm5BVWxyZDR4OG1tVTJXaS1mVkZDcFB1RDVwMlRWcXfSAWRBVV95cUxOckprWm5tYjdCeTA2VWdWRlRzUTd4VjV2WHVJV0VqVU5QWnFrWDI0SzA3U0pmZU10TWtfeDdRSTJOb2prNjdSNkdvcVBiREktMWg3SERLdDUzdnlZb1Q3VENWSnVl?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 12:13:00 GMT",
+      "source": "名古屋テレビ【メ～テレ】"
+    },
+    {
+      "title": "【サッカー日本代表】遠藤航と守田英正 今も腑に落ちない森保ジャパンの功労者ふたりの処遇",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGtqOF8xd0V3WWtPa1hBY1owMGtCZ3VkSmRMMGFKZ0txendkMVFUbWpaVzVqbXpGUWt6Q2FKR2V5c24wZXZxRk5DYldnazh3RDRXcEhLYjVNVGNtVEFHQllhRlFNQXlJUERBSjdSelZReUQ4Y2lyeUtlNjVBUHkydw?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 07:05:37 GMT",
+      "source": "webスポルティーバ"
+    },
+    {
+      "title": "「スカッドを整理しなければならない」W杯全試合出場の日本代表DFがまさか！半年で退団の可能性を現地記者が報道",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ocFBaQkFSczNJbEhiRVNBUzJXY21aRGFMendxNkxzTnVPME8zTDZnMEJMajE2V1VUVGRtV25GQmRPQXR6dWtNSTVmOEZqZURWTXo5VE9yS3hhaGpfeVRJREN6ZWkxSm5kUENtODQxWS12V1RHNVhtZHVuY05XV1k?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 08:00:00 GMT",
+      "source": "Yahoo!ニュース"
+    },
+    {
+      "title": "「日本の超有望株に試練」「期待外れ」W杯落選の22歳日本代表DF、“まさかの現状”に韓国メディアも驚き「過酷な冬を過ごすことになる」",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42S1NsVkdVUFVrd3FWOHlYRTBYUVdHVWVySzN1cHpvdXhXRGFQcDBMdXBEN0dhRmlsemtBU2xQZGFna1F6TTE0Z2xaaUQ5bC1ibWphdElKVUhBQWF1MDBMSERjY9IBc0FVX3lxTE0tblRic1hGRjNob1cyakpEOWtzOXBIVHRsQ1RCcWh2LVJfWkYwMTdaWXE1QjNzSVNDc2puNGpWdERzc25wRTMtTFlKTm9OYlN4djF4Q1R4bzhHdTBETEI5bXoyY3FMc3hpSWxNZmxURWJFVzg?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 07:02:57 GMT",
+      "source": "サッカーダイジェストWeb"
+    },
+    {
+      "title": "日本代表・森保一監督の三男、サプライズ結婚発表「LISEM」りく、ティファニーの指輪添えて",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNalVqdGlTVE4xSzFSdmlRTGt3YXBDWHhLZjJ2UzY5VGpGSHJsLWVyVVhaRGpzZ3FaY1k3S2pBY3JiM042VjBCZDVuMkJaUk94aTRrempmcVRZVTBQbUZVUFRsY2o5REIzX3VXOUpHdnlqZkU3TW5nNnhocWZNcjlHM3A0ZUo3SFRWYlNKUQ?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 06:59:51 GMT",
+      "source": "日刊スポーツ"
+    },
+    {
+      "title": "「SAMURAI BLUE 2026 展」12月29日よりblue-ing!で開催…森保一監督の功績をたどる特別企画も展示",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5IR2o0YkJMc0hKSEVtcVB0aVZoa1pGZm13VVFYQmFENUtHakk3dkpZeWZkMGVBNUtXYnl0TUwtdjAyRnlvR0tZYUJuUFdadURxRnZEMXRBb2gybmlvOTFBaE5EMW01elBSeW9wdXJlQVRPRlA4R0Q0?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 06:30:48 GMT",
+      "source": "サッカーキング"
+    },
+    {
+      "title": "岐阜FW浅田大翔がU-19日本代表から離脱",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QdEN4WlpvMEZPd3paVktnZjE1V2JTMERTaV9ULV9qbmIxLTVyTTJjWC1OZXo1eFFGc2phd3o4UElzUFgzd205dFJtYlBhTEtMTFlxdjg1Qjhwano5U25Cekh2VWZjOG5BS1dV?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 04:10:00 GMT",
+      "source": "ゲキサカ"
+    }
+  ],
+  "brazil": [
+    {
+      "title": "【公式】ブラジル vs 日本の試合結果・データ（ワールドカップ：2026年6月30日）",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxckZ2ekdjQ1E3WVdlVE5WVGxxRGNjZVRmcU1vX3J0U1pJMlRJcnl0ZklDYjZYQ3JSZkU5OTh5UVd2T1lXTy1Ia0tjQVBpT203em5hbDVRWVoyV2ZFbVZYTHpFSGk?oc=5",
+      "pubDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+      "source": "Ｊリーグ公式サイト"
+    },
+    {
+      "title": "【製品情報】2026-27 PANINI DONRUSS ELITE ROAD TO FIFA WOMEN'S WORLD CUP BRASIL HOBBY",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPSXF0bWk0Q3lJMTFFc0U1elpsZVczZjRmR191Rm5KTTVrZ2hqNU5JX0ZZa3FfVGpLMEFKY0IwMklBVjQ1cGRiMzctUjluaWxLNmJ1UTZvdHlacndNZGJUZEFSRGFoR2YzTTUwYlp6dmpMbWJHN04xbGVxdm83NGxUZGxUMGVqeWFqaERaZVZ1aDFqN3FUVE96cGJhMFpHbzJFTGNyM0pXYnpMNVJfREtVQlh2a1E2NlI0eFRGVGdHRzVSMV9xRnlhcERCNlFJRkxrSnJfZkdSZGprNUl5OW1WYmdaMjZ3MWNobXR1OHNxOFJqR0FIUlpRbFhENnZZbjduU19qVlE4aWxXLWc?oc=5",
+      "pubDate": "Tue, 27 Oct 2026 07:00:00 GMT",
+      "source": "Trading Card Journal"
+    },
+    {
+      "title": "FIFA女子ワールドカップ2027 ブラジル大会｜組み合わせ・日程・放送配信・なでしこジャパン最新情報",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBENm5IajVnTWFHQzItbU9EbFNoVHhKWVpPbHdyZVIzZmxmbmY3WWlCYzUzeTJzWHg2YkZMX3ZPU1BqZnFKaHNMN3lsbS1JbjF6VXREM3ZhQVVfNFBqT2xCenRCb05mNGQzclQtd05GVQ?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "source": "サッカーキング"
+    },
+    {
+      "title": "「重圧を感じていた」ネイマール、W杯メンバー選考を巡るアンチェロッティ監督との電話の詳細を明かす",
+      "link": "https://news.google.com/rss/articles/CBMitAVBVV95cUxOb1pNbFpaWXNjMlpuRVdwMDN6UXhyNHhoNU1wenhXaGZNQVR4WXpndWJvVmE1VU4yRVU5bnpiYWh5UUhrSVYxNGx0b195UWY3eTFYS3VCZGR1VzFtcThmN055YjFQNG1VOVM5UmpxTkxzdmFpOHZLUWVGZ2lnUkxnT0REZWJZSnBIU00xemxpZWZsYjF6NzlnMF9MM21wV3pyVUZfVW5KSjhXdUVFQzI0a2ctMEhlUDIxTTNBZkVUd1pyWHp5NmlxLTR6cHBGYjFkWm1qVXRKYklLZnNlVTh4U1JGZ3JkSzR2SElRQ0VRWDRfVUF6S2dxV2g2MDl3bFhIVjR6QmthUVZYSXlVbHl5WlAybThsSHY1RTRISS0zZmdxTGtTSzVuNjlreHJZSUlvNldLM2ZkVmtqMEFGdExibFVVMkpoY2hEVkp4WExXaVdnU1ZXOWNoMkY3U2ZRNEpDMW5aSVlsSUtxX3JEdmFBczdlUXJxOHhxelhGcXZhYTlPWDRxaUxtQXFRT09jUHZPdDZoeklMOTVZM1FvNzR1M0N4SVhDWnNWTXp1ZFlDcmhiTGd4REt6TjhaUTUtZG11eEwwUjNOUmVnMGtxVDE1b1dJdnNaQTg5UmstMW5UXzh2MnY1Z0J3TmxMZlk4eTZ6TTUxeGFHck9vR2ItTVVONjJiQlJZU3pVWmRXV2xQWWRwTzA2azJEYVVUV2J3SG1JZ3NhNjdXRkRmcUZWaXBXbE0yd2VGLVZVcElMcWdYYnBVSmx3N1ktM21mTVZ3bnNZd1FlR0tNOWR5Z0FBSXNQRnpzRklnZTBkaFRwU1hhMTdaVy1PbXNCQnRPV3ZtRlNDaGwzQjZyTzdsRHVoYzdFaDlmbjBYYi1YZFVNZ2YyNjJEUld5dEpGaWMtOVdlMTk0emVyWA?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "source": "Goal.com"
+    },
+    {
+      "title": "「まだ多くの力になれる」ブラジル代表復帰を目指すブレントフォードFWチアゴ、初のW杯では「夢から覚めるのに時間がかかった」",
+      "link": "https://news.google.com/rss/articles/CBMi7AZBVV95cUxQNWI3MVJIcVNpb0tKZVdBZl81dWZxWFpHaXZRX19VdTRMQUJEZVNnX3RhUlg5RDZRX3RXNWVnV1cybG9hcy1xTlk4ZEdldHhUSHVydkFKYjNCbHJNZExnOEdMeDVNaUlTWWhXeGZmNENnY0tBVGVGZnVIMUlFaElOX0kweVNyOFNTd1NSSkt4TkJ2V1ZpMDRocDk3TVB4blJYd3J0SnR1VUZhX3RERDhxQ2x4T3RZcmRDc05WZ0wxNE9LUFZKYzBwUFNMbXZFNlZsdzRyR3ZjSkpWYVZlWXFFdjBTSXg0b240VDJpZ3REdmtza3B1LTZjd0Y4cVNnSi1Pam1BMnBnaFlvT18tZTJYYUZfMmE5U1ZPTWxseFhLWDNCcTBFMXdGZmNKZTNZVmpoSXZFUDR1aFFNX0tyd1BQMWdLSkFoWVlhY2gwYlFHTGZRbnB0T1A3VDQ5cVZpTWlLZ0NjRlg4ZXowczJ0M0RiZUw4MUp2RG1pNl9TYV9BZXlfdGtOT3h3Umg4d3JUWnFHSzYta1pFek95S1dxVmx4TkFQRFNrRGJvai1rS2hpd3N0ZjNEZEVLOUVQQXVzdWpiTzJta1lUYmpXYVNqSnM5bzJaU3loV2pvRWU4YkMyZVU1ZFUtQUROSHdqUWtYOTlJQl8ySFdpRXptLWdSRFJrMDh3NVRFc3o4SnJZRnRWUHNYdHlYSzlCYzFQMnRIYnA4RWZ1aGkycXM3UkZYSERRbm5OWFo3RHJjQkpHY0tvbHJHQjBUcDlLRTJYS2pmdnpYdWZ3NXNXdXNSZzR2XzVzWWdwaFpuakFMVkdQZTVtenJHWi05WXhPUlF0ZEZRSnppRURHYkx2TUtEZ0dlOWZoWXVMaDNmNzlWZXlqMTVrb3dmR2FNUHlhYVZpajRZMmliR3VNT2FjU2Y3NDdDWHd4TEFwXy1aWWd2MGpmMG9uR3UtQ25GSEl2ekpsYUF3WlNHZ0VxSFd5bjV3T3VSbTd5cWdlX2tSeUU1dDVzSndZX2NDTUJHZnAzaWJicFVCdGNhd0hVYm5OVW14Z3F5c1V3RmxBU1pvbkQ5eU0yMEZ3ODlLX1NmMktjcG4yVHViLVJCSk9OV3gzcUlha3pxdm1LeGJpb3hxRHpiY1BkcVYzYTZ6Wm5nQ2NIV0NOTmQ?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 10:37:45 GMT",
+      "source": "Goal.com"
+    },
+    {
+      "title": "【なでしこ】狩野監督、ブラジルW杯優勝誓う「地球の裏側と遠いですが後押しして」開幕まで半年",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByR0RDdnhuNXJScEhyQVBoU0lfNFZmQ3o2cE1iQ3RwZms5V0JmUjI3OS1kd0FtbkNrcUtFSnF6a3FXUjZvMEZXWFl4RVdfNzdfUFZuOXhVUUxsZTBxUDYxZnFlemRSM280alN3eERHc1FhSjF3bnfSAX5BVV95cUxQYm1YcmpCS3AyallyVlhTMUN1R3JSVVRtdndxaDlwS1BRUXpaa1JLM2VOaTlGNno0TDBkcGExVGVDM081NzNHcGFIQU5KdmZObHZtT3ByT2k1ajNkbC1YSTRFQXdkQmFhSElfMlpobGhyOV93R041QmYwYWpLMGc?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 09:19:27 GMT",
+      "source": "日刊スポーツ"
+    },
+    {
+      "title": "サッカー女子Ｗ杯ブラジル大会 開幕まで半年",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aZG5XTFktQkRJM25qOTFWLXlpdF85aE5mM2dPN1EycDdMRGFwdmFoSm84Y1g1bTQ1WWdjZGQzdEp5OV9TZEZnLU9sd0Z5UEkxVWNzNnJXNk1ycEFLUjMw?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 06:30:04 GMT",
+      "source": "NHKニュース"
+    },
+    {
+      "title": "【対戦チーム情報】ブラジル代表 新たなサイクルに踏み出したサッカー王国。イタリア人名将は新戦力の発掘を重視～MIZUHO BLUE CHALLENGE THE KALLANG FOOTBALL SERIES SINGAPORE",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ITk5wOUJ3a2JsUWhiYlZWa1l2N1BOU0RzSWZjQnBTOHFvUUU4M3VOeWlRN0ZhX21XN0l5ZkJSVTZPbGRiV25pV1dFOC14bFQ2MzJUamtsTkE?oc=5",
+      "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "source": "JFA"
+    },
+    {
+      "title": "TikTok、FIFAと「FIFA女子ワールドカップ ブラジル2027™」でパートナーシップを締結",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YTkdkdVd0Y3BndDR6enBiMzFRcmp3VHZaYVlqbEZzaFpRVHZlcm1vRFZsU1hJaW5mcXZSNW1YcU02dlhHbEV4dTIxYjFDMzdBR2J5Y1VacXFlemt0RVc4ejg5bGhyVTRadmc?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 15:00:01 GMT",
+      "source": "PR TIMES"
+    },
+    {
+      "title": "FIFAワールドカップ2026の試合日程・結果一覧！オランダ・ブラジル戦の行方を分かりやすく解説",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaZktyNXQzM01tWE0wbll1TmpUa2VrNnZtcFBFdW9wWGozOU8wTFFNRnJUNzVOOGtpSXZGcmpZRVhJcUkzQlpqMzVzQ3RSN3BrMk8xWFVaVzF4R2RVbkpsUkttbm9fWkZkUldtWWlLQXpCYW5TWU5F?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 02:09:40 GMT",
+      "source": "abvmucet25.co.in"
+    },
+    {
+      "title": "【FIFAワールドカップ】7月6日の試合速報・結果 ブラジルvsノルウェー、メキシコvsイングランド",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWHJ5VDJTRldfNDcyUjdHc2R0MWE2Q0R2QmNfbERnRzlramctNURZVlJGYmVwZFdnN05KbEhmVHMtSWpCODl1aW9DRUJvUXc4NlJXVDRNZTB3VDY0THNyQ3pObWpLZlBrZlRPN0NjR01aSVQ3OXJYQmFpMTdqTWt5QWg0QkxrUQ?oc=5",
+      "pubDate": "Sun, 05 Jul 2026 07:00:00 GMT",
+      "source": "Olympic Channel"
+    },
+    {
+      "title": "【試合結果】2回戦 ブラジル vs ノルウェー｜FIFAワールドカップ（サッカーW杯）2026 北中米大会",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsdXgwbnJBOFlLYUpTbVpkTkhoVm1yazVOV2hNbE5VU1pTVktKbFFjdERWV0t6TThEdEdUbHpBeWx5V3Azbkh0c2lOUngxUHp6WlJLeFoteUlzdUVJUGZnV2F1TXpoV19wWjN2WENCVQ?oc=5",
+      "pubDate": "Sun, 05 Jul 2026 07:00:00 GMT",
+      "source": "テレビ東京"
+    },
+    {
+      "title": "ワールドカップ: イゴール・チアゴ、W杯開幕戦先発をアンチェロッティ監督から告げられたと明かす",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BcFRuM3FNRjBTQ1I1S2tfVVVJZlBuUGZNeFUtYjRfTDFuSUxVcndJNV9PT1Z4YlpsYmlGeHFOQ2o1cExoWmdOYkx2Q3dlbGswblpaTmNNaw?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 08:11:00 GMT",
+      "source": "懂球帝"
+    },
+    {
+      "title": "【結果】サッカー日本代表ブラジル戦、３―２で競り勝ちＷ杯のリベンジ果たす…途中出場の坂元達裕が決勝点・久保建英先制弾・中村敬斗追加点",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zWllCOWVUOXIxR1FzRi0yMHJTMGM5M2ZZWnY5cnBya3lIblRiRnJtd05uaF9faC1fZzgyWDRYWnoyNU82eF9NMkJXQXFXZHgtRmFoeGlKb2Z5ZW90bklJX1UzcEhRZU9xSDY4OUFKOGdJQ3VhRTB5Ng?oc=5",
+      "pubDate": "Sat, 14 Nov 2026 08:00:00 GMT",
+      "source": "読売新聞"
+    },
+    {
+      "title": "サッカー男子日本代表vsブラジル【11/14開催】丨日程・放送予定・ライブ配信・日本代表・選手一覧・見どころ",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZlFBR1lua1Fobkp5Ymg5SU1OVTNvUU1uR0NDbkZIakZOLXBuSWxjRzdLZkpHNGxtZFFXOV95c2syY3VtWTdubEVramI3UXAxTmZKNTNRMVpHSk94X1FMaWV6ckpBN2lwTFV4eGtFUlBRTVd6VlRIeC1vd3l5R25yVA?oc=5",
+      "pubDate": "Sat, 14 Nov 2026 08:00:00 GMT",
+      "source": "Olympic Channel"
+    }
+  ],
+  "france": [
+    {
+      "title": "【写真・1枚目】W杯決勝KOの90分前に閉会式が開催…トム・クルーズらが特別出演",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSmlaWmFqR1htenY3cXBiUzRETkEyYko1Vk5WRkoyMGNJMkNPSEgtVVQtd0h5dG9qYWJpUHpPdE5JVloySU9ELXp4dDVNc2RWcUNhV041cW1OX0RrX0Y4WUxTSkYyNWRnaFFSckJ1a2tEQ0FweXRtbWNIMktHazlIa3hhdmF2Tkh3NFV4c2I0MlRtUzFDb2sxdG5EcW9MUkV3emg1UmNSTmd0YlUzMXFYTHd4cklLaTNrakRhemxR?oc=5",
+      "pubDate": "Wed, 15 Jul 2026 07:00:00 GMT",
+      "source": "サッカーキング"
+    },
+    {
+      "title": "FIFA U-17ワールドカップ",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQlY1UnhrN283Nmh2MGNLLTczM2cyS1plYmJUZmoyR25TQjQ0LWRLdjd4Y3ctNkVScUMwbXVsUXg3YzU2WXBBSnNVcXg5eVZuVHNEelZfaGZoSkF2Z3VGa0pXQ1JxQnpGSHBVT1RuRUdiemxsTUlwY21maUJuaVROdmtR?oc=5",
+      "pubDate": "Wed, 11 Nov 2026 00:04:19 GMT",
+      "source": "DAZN"
+    },
+    {
+      "title": "【試合結果】準決勝 フランス vs スペイン｜FIFAワールドカップ（サッカーW杯）2026 北中米大会",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NaGNjY3J0NEhVaXZqVWRMNURwb1FwR1c5d2xpRko0QkRhQmo1OFcwTjRGekNGeTVPV2JYZWpoazc2ZVBXaEZ2R0ZaYkRER2VHUDBBQlVveDl2TnBnZy1IX2ZQQWdkWXJWZm5na3BFOA?oc=5",
+      "pubDate": "Tue, 14 Jul 2026 07:00:00 GMT",
+      "source": "テレビ東京"
+    },
+    {
+      "title": "【北中米W杯】スペイン、オヤルサバルPK＆ポロ弾で完勝し4大会ぶり決勝へ。フランスはエンバペ不発で3大会連続決勝進出ならず ｜フランスvsスペイン｜FIFAワールドカップ2026",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQ0EySFdFSHBZYWZYc1lTUjQ2Y05vVVpJdVU1ZDFnMDVON2YzeEw2WnNmOVNhYnhZa1RCNXpvMjVvcXJhdnFDeXZrQUJrMmo3cVJpcTdZU3h3ZmxMSjB3N2dMYXlkb0w0MmNJOVU0WVEwWnV0Y0xtSFNmV2xiYkxOeEJNZ3dfRXZsNTBhMlRhZXZ4MzBXOV8zM2NNRXVBYVlYVTJ5WXByRVhpX1JLY19JWk8xS1hEcVZiMEMtOXNrM3JCUjB4RkFVSHlqWmRnX2pqT0NxLVl4QVQ2Zw?oc=5",
+      "pubDate": "Tue, 14 Jul 2026 07:00:00 GMT",
+      "source": "DAZN"
+    },
+    {
+      "title": "【U-17W杯】仏メディアは「押し込まれたフランス」 日本はシュート15本、前半はフランスに1本も打たせず",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VU25CSzlRRUJDVFZlZ2NYRE54cHgyTnd5Tzdvb2F4ZEFMUWZrNDN5a25GUlRFN2g5M0YzMUNmQUNRNFRBeVdVeFpuM1dpNDMwdXdaVDc5QWc2NXI2VmIxMVJXRk1DM2VPWk5odE4xU0taVmlNQWFoeW5zQmt4Q0k?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "source": "Yahoo!ニュース"
+    },
+    {
+      "title": "準決勝 フランス対スペイン",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHXzAtX2J4S0MwUTZVNnNmSDhhbFN0NzNvTmtmUXNlTTktaHFLQVN2c3YtNXQwc0JwNElvQ1duRkVzbVBGSk9FQk5QbFNuRDBxdHItZVkwMXprajdpdkY4WC10OW0xakREc05GNkZR?oc=5",
+      "pubDate": "Tue, 07 Jul 2026 20:21:20 GMT",
+      "source": "NHK ONE"
+    },
+    {
+      "title": "【ワールドカップ】優勝候補筆頭のフランスはなぜ敗れたのか 「最強の個」を集めたスター軍団の落とし穴",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwNEtrMlRBejJpZzB3NzVhUWdtVmp1clBqRllWYWtzaGhwYVZKUnk3TjRDdVc1OHJLUFpxSG03WWNQMzUyYVpKRllHblRUd3IyakNCc2VLSG9BUXBhNFhKa1BjbmVrOTg1MkZhZE5JcWtZUlBXSzYteFFFQnhKRnM?oc=5",
+      "pubDate": "Thu, 16 Jul 2026 07:00:00 GMT",
+      "source": "webスポルティーバ"
+    },
+    {
+      "title": "【FIFAワールドカップ】7月10日の試合速報・結果 準々決勝フランスvsモロッコ",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX3dfbDJfQ2lWWnNoMHU1NksxQm8xZEFSbDY1SkxnRXRiVkxzdjZXeHc2RkZ6alZDVWpkbnRZRzRIN1l3ZXFvb0xuZXQ5UkpZTnpxWWoyWlBMUllVeDlnNFBBT3B0QmpDa0t5bjhoR0RHZGtCMGZNZmM2RDVMTGZGbjVTc1ZiMUE?oc=5",
+      "pubDate": "Thu, 09 Jul 2026 07:46:09 GMT",
+      "source": "Olympic Channel"
+    },
+    {
+      "title": "【試合結果】準々決勝 フランス vs モロッコ｜FIFAワールドカップ（サッカーW杯）2026 北中米大会",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RQTkycENwd2Y5bUVVTW9CSEEzcG1PTTJEU1hmZVRPdVkySHVkdlpvcWhveDk0S19UNGpQVnFYeWVqSU5PUkZSWnBDa2VuTkNoUk44aW1BbjJCc1JQQTJRUkJETEpFODQ2MHJaUzlrOA?oc=5",
+      "pubDate": "Thu, 09 Jul 2026 07:00:00 GMT",
+      "source": "テレビ東京"
+    },
+    {
+      "title": "【試合結果】3位決定戦 フランス vs イングランド｜FIFAワールドカップ（サッカーW杯）2026 北中米大会",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9USWY4Zlp6YkwtOV93WmtLRWplSC1qZmNmMUlyQVhSRkVPUE5TaXB2X0RhNnd6V0FfVTB0RFNmTTVBTElZWG5mWmZ1QTg0UjVIaHdiUmRrdWxxTHVkZkQ0RXpXRGJLZTNjYjB0dFpOdw?oc=5",
+      "pubDate": "Sun, 19 Jul 2026 07:00:00 GMT",
+      "source": "テレビ東京"
+    },
+    {
+      "title": "【決勝トーナメント ベスト8】準々決勝 FIFAワールドカップ（サッカーW杯）2026 北中米大会",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13cExIR19pWUpMdFVtZERTLWZ5dURGUTRXVGhMQWREZHNkeHUwd1diZ191aXdZSW5CWHNwU21lbmRqWXBfTDZhdmtYckh5bHgyZ0xIY0RZRFVqNjJSM0RWdFMwRWRKOWx3ZExBRWRHcw?oc=5",
+      "pubDate": "Sun, 12 Jul 2026 07:00:00 GMT",
+      "source": "テレビ東京"
+    },
+    {
+      "title": "FIFAワールドカップ2026準決勝丨日程・放送予定・ライブ配信・組み合わせ・出場国一覧・見どころ",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV19CSTk0TW5fbl9HOTRoRHRqVEZGSGpPclZTMWxsc1hFb1ZkRHJib0RTYlp4dExLVm1qV3luaU1JUDk1SVhCUThCNEFwUHdQUjg5SUV4ekFFNVlHeHFHUzRiYTUtQUNlM09RVUE1VFQ4Y0JEQ3VCLVh6enBRd0hpQmpfR1NVOGxsTGY0?oc=5",
+      "pubDate": "Sun, 12 Jul 2026 07:00:00 GMT",
+      "source": "Olympics"
+    },
+    {
+      "title": "FIFA U-17ワールドカップカタール2026 日程・結果",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU2hhUi1fYjBya1d4OHBGUVY5SndVbXBYNG0xRjVYYlVXSHJXLUlXR3k2cEhpYWQxUnBZWm1tQndLR3Z4TzF0TGp1WmVSeDhsMHd5Tl9mQWppV2hVU0J6aElwcnpkc0VVZkFJTFJSQ1BZRi1HUHJPMmdkSHJ1UWE2cVpOaTNPZy1iM2NsRQ?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 07:49:54 GMT",
+      "source": "JFA"
+    },
+    {
+      "title": "【FIFAワールドカップ】7月19日の試合速報・結果 フランスvsイングランド3位決定戦",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS1U4RTlyaFZwTVhYMGE5ZnIxdmxjLTNXazVFMWZrYm4xSWozeml4SmJrU3JSMURDU1ZiTVpIWjh3Y3EwTlN2QVh2b0ktNENPQjFCNHRKV01HcVJYMldNTk9RVXp1Q3F5VjkySUo5TWh6ODRCd2NvOTZSLXVHbTg0dXRmaWJOS0twaFJwRzJlTDZOSjBsOFRQdnZjc2lCamM?oc=5",
+      "pubDate": "Sat, 18 Jul 2026 07:31:55 GMT",
+      "source": "Olympics"
+    },
+    {
+      "title": "3位決定戦 フランス対イングランド | FIFAワールドカップ2026",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8ycDlpTUxwTlRBdmc2ZEFwbjI0a1VRd1FiMmN2N3d4eTQyUGk4ZkhTNHdhVjBDajVqWHZrdlZxNlljdl80TXZBejJvTERMZlQxNkk2Zk12WTR5ZnBxUW9zcnpMXzU0aHRNU0N5OVdn?oc=5",
+      "pubDate": "Sat, 11 Jul 2026 19:53:56 GMT",
+      "source": "NHK ONE"
+    }
+  ],
+  "germany": [
+    {
+      "title": "【フッスバルコラム】クロップはドイツ代表の何を、どのように変えたのか。その影響力を追う : 中野吉之伴フッスバルラボ",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44bGM1TWszNjVUS0Fhbmpla05Ha1FDZnNsOTV6YlFJSENJVG5tZ3UyU1RLUkVhektLS1JudU45QklHNzBTWVVQWlNQWXdCWUpFbS1GZVRlN1owSzNod2JmS0xiN3FzZw?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 08:08:07 GMT",
+      "source": "タグマ！"
+    },
+    {
+      "title": "本当の｢死の組｣は？ 女子W杯GL、平均FIFAランキング3位。ドイツが頭一つ抜けるも…。2位争いは大混戦か",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NYWNjVmctaExzNldUbTZPalIzTEVvdDNJQU52Vk5idzN4RFFDd1g5VE01dmJJLVp4Mk9iR2F3NklhMk5pZ2F5N0Eyc2F0U3lBNUVCZElJTnNId1dkVXZTTGtuaTBKVTFYcGlwSDdXLTU0UlVkMV84di1XT0s3czA?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 08:00:00 GMT",
+      "source": "Yahoo!ニュース"
+    },
+    {
+      "title": "【出場チーム】ドイツ代表｜FIFAワールドカップ（サッカーW杯）2026 北中米大会",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54Yk9NelRwM3ZFbkdoNmlaZEE5alRxcGh0V0tPZjVMakVoWmRKMnNIbU5sWW54bmhieU83clhtOTdJWGJmWG1oUk9Rd3o5RW1ZNWd1UDdjWjQ5WGIwZktrbmVFaWFIRTVUbnJGQ0Y0TQ?oc=5",
+      "pubDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+      "source": "www.tv-tokyo.co.jp"
+    },
+    {
+      "title": "German soccer team wears last Adidas gear 独サッカー代表、アディダス製品を身につけるのは最後",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94N3ppbzJfbm04RFU1cFMzcEtuZzB4T1FzUWZnbG9MOGFadUw2UWRPbnRuQUNsZ3I2eW9VMVlkeWw2UF9pV25pbDlrdW10VXhoZEhRazB3?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 15:00:00 GMT",
+      "source": "朝日新聞"
+    },
+    {
+      "title": "【FIFAワールドカップ2026】ドイツ代表｜メンバー・GL試合日程・放送スケジュール",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTE1TX19tUDlUUE1Edl9pODEydzJNYzR3THFUM1FmLXpwYU81dlotcEZpRjF5Z1hUOXBuX1liaDVXeVVyV0F2aTZMMjZ4OHJ2Mk9WWFBTU1o2QlYwaUZEdkdqNDFoeHZsa1FwN0c3OTN1d0UxVzVPcm5kX1pWQWJ5VlhoblVqSkZQTml4elctcGdfM29Lc2I3T18zMmt1a3VoT3c4d29jSGdyZmxxTTZmVUNobXVHYWotcHQxR1hXYzNxenV2S05CeHZSZ3dlQzNyVUxsVUdB?oc=5",
+      "pubDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+      "source": "DAZN"
+    },
+    {
+      "title": "ドイツ代表の“不敗神話”が途絶える…ワールドカップでは5度目にしてPK戦初黒星",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oVzZZMTQ1Q213dUdJTGUwYndTQ1d5d1pwMWV2ei1aQjZMNG1BLVRfSUVFZURzaHA4bTFpdTV5X0tJRmZjZ29kTUhLSmQ1bGFYNnN4VmVfcGFVQk5WTlB3NmVzM0hwUHFEaDZCb3lwRQ?oc=5",
+      "pubDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+      "source": "サッカーキング"
+    },
+    {
+      "title": "決勝トーナメント1回戦 ドイツ対パラグアイ | FIFAワールドカップ2026 2分ハイライト",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CTE1XQlFPbEx4by1iZktsdkVFSk5yaDEzUldPbXlSMzI5YnBzTVRMZkc1eGstSVN3eHl6bFBid1czSk9YbmtEVHRxSVNIZlB1MGlSeEZpQk1ObUEzT2tsMWlJYU5tRURWSkROU1h3?oc=5",
+      "pubDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+      "source": "NHK ONE"
+    },
+    {
+      "title": "【ワールドカップ・敗北の糧】日本代表、ドイツＷ杯の衝撃的逆転負け。頬を平手でひっぱたかれた",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE96cUx6QXlZZDB2cnVCeUd1RG5YaUVJaHRjVmZjV2xSVHFaUzVOajNwVEV5cHdiX0lGZmthME9FQkhiVG1Wdm9z?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 22:34:11 GMT",
+      "source": "スポーツブル"
+    },
+    {
+      "title": "【ワールドカップ・敗北の糧】日本代表、ドイツＷ杯の衝撃的逆転負け。頬を平手でひっぱたかれた",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQekRaS3h4R2lJOGJsMENwNjVmN1N1WW5WNFd6LTlrNFgzU1o3NkthNVgwV1EtVDdLXzZQeUpwV2xpY29kM3RZMF80eTlvcG9BaVVMazdfRlU4cXRabE9wekVSTk5jOVVIa0xIai11S04wVnR1Y0pQVGlmLUpHeXlWRQ?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 21:45:00 GMT",
+      "source": "webスポルティーバ"
+    },
+    {
+      "title": "【ライブ速報】サッカー日本代表vsスウェーデン丨スタメン・ゴール・スコア経過／W杯2026",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbExSVlg0RzdCVXhVeGgzNnRhOGZza3ZFWDFmSXBKQ25QbUd4eU8xUWdSdTYzcUgzZ2x5a0lRaFlLLUhhQnRKOFNWSk1QazYwdzJXaERTV0hGX0VwOGVRRkhaeXhDSW1SY2ZEaUZmYWptcnU5V2h3SjMzaGdhM203ZTQ0WQ?oc=5",
+      "pubDate": "Thu, 25 Jun 2026 07:00:00 GMT",
+      "source": "Olympics"
+    },
+    {
+      "title": "島田芽依「移籍という大きな決断を、自分の力で正解にしようと思っている」浦和で培った武器がドイツでも通用。視線はワールドカップへ【12/24レディース練習後のコメント】",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hMFgzVXZNYUNTVzFzVm1RaW1uOUxtZHF4SkpXbnM2ZllkSzJxWWdkUGVKd0Z4eG51SnVHeG1DRi1LanpZaXRPcU9ZYWpWQWFELTJrQldQbUpSajhObXp6Z0RqYV83UkxKTWNYZQ?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 09:30:33 GMT",
+      "source": "タグマ！"
+    },
+    {
+      "title": "ドイツ代表、北中米W杯のメンバー発表！ キミッヒやムシアラら26名…40歳GKノイアーが2年ぶり復帰",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ESFdlUE5LeVRIdVNNV1BlaVRrUDA0bTFLM3Bud0o3dmJic1l1RjFESVh2aXVUWC1CUktlSF9XLVB5VG5CRldCUzR3SGxWbl9Xbml3ZWU0WTZ4LXdaTElQSGlOdXpCQjZyWHNQN1ZUaw?oc=5",
+      "pubDate": "Thu, 21 May 2026 07:00:00 GMT",
+      "source": "サッカーキング"
+    },
+    {
+      "title": "ドイツ代表・FIFAワールドカップ2026丨日程・放送予定・メンバー一覧・背番号・フォーメーション・見どころ",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQVdfZW52REZCbDM4Xy1YSVpYYWNuM3VpeG5XUDBfQVNxUlFncXNXWVc4VHNDZEJMVXpzVUxCUjFtT3hYNVdFV0xTUUx4aHpVUGJSMHFsZEJiM0RwMnlLQXJWNUV6YUt4V0tkalVGRGZsNkdmUmlSVWdHNnlpaFFUSWJwZUtxMHVuLXlHcmxjbw?oc=5",
+      "pubDate": "Thu, 11 Jun 2026 07:00:00 GMT",
+      "source": "Olympics"
+    },
+    {
+      "title": "1次リーグ・グループE エクアドル対ドイツ",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1QmdEREZlb0ZhaVB3Q3N4bkc4SE5rMi0yQ1h2SVBVZTVmcGtFQ2xNTElxMVlhdVp0Z2w2QjhKTjRKaHVoMVAtTWphSmZJZTl4Zzd4YWFWOE81eWlDNHctRzdHUWVBUkh5RnhxZnZn?oc=5",
+      "pubDate": "Sun, 28 Jun 2026 07:00:00 GMT",
+      "source": "NHK ONE"
+    },
+    {
+      "title": "【北中米W杯】ドイツ、ゴールラッシュで貫録の勝利！初出場キュラソーは初得点を記録｜ドイツvsキュラソー ｜ FIFAワールドカップ2026",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTlpyVlZtQlJNWEdTV3E0UkdrUE5OdEkyZzlvM2I0VHpMbmQ3bmJlWWNJNlN3dDZpc2h5WXRaczA1NzVPLXZ6ajR1Q3d2MnVuYmVRdk9yTF84ZHlvMW9icXNiRzRZNERlcGJrQS14RUE1ai1mbE9FenNXR3hYSVUwQy00Njk5aVEtYUVaSmJ6QXVOS0YwUzVkRXlaLTM4RUQ4TkxMN2MwS3d4SGxwMEl0U28zZDh6aFoteU1PRlBFbnlYSzJTMWJZcXBwVXRVQjUzTTJoUmN5Tm1PVnc?oc=5",
+      "pubDate": "Sun, 14 Jun 2026 07:00:00 GMT",
+      "source": "DAZN"
+    }
+  ],
+  "spain": [
+    {
+      "title": "【W杯2026】新スター誕生からピッチ外のエピソードまで。忘れられない名珍場面12",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fV3hhY191YlJuM0s4NlRJaU5VbG8tUnlVcEgwQ0hrMGU1ZUdWYTZ0dm0xb3plSU1nOHpNREFRLXgtbGFsV19BXzF5RlZsN19CdExUUmlSdFBmdldpNkNkODkwRVpFZmk3eVAxZXZNT0lmYVNvOWExak1FR3FKZw?oc=5",
+      "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT",
+      "source": "ELLE"
+    },
+    {
+      "title": "「僕にとって非常に良いことだった」ラポルテ、W杯とEURO制覇を経てもスペイン代表を選んだ決断に後悔なし",
+      "link": "https://news.google.com/rss/articles/CBMi0gVBVV95cUxOOC16Q3QtZlRKNFktM2tMVVloREJieFRXMC14S0VaOVNPYk1xeGNvOUh4LXZIX0RHR0sxV3EySGY1YlBXWWZEZEhZenExZ3RqekdQNElrQXFScGg3ei1XTXhEZDRCemFra040cEpKdVpTRW9hT2tnZlV1cEVGVm9mZ2R0VnlNcGtEMUhta3l2M2l1N05iTDUyVVB2N0lpZzUzZmtnUlQ5NXdkNFU4S3N0WExDeG1mZHVBMVBDOWNHTm5UMTlGaDU3alJZbFE2YkhBaDNUMmhXeWw4a01xOUlDUzhqdzA3QmFDZEhVR2h4ZDNMOC1sMUc0US1kV09LUVkwQi1MSTRwRzdjNnEyMVJpbjl6UDVUQUJoQk9kcXVsWjhjU3NZc2IxUUZ2ZjRtZ05qUXFSR3U0QVRFaF9NYjNtRXRnaU13V3R1MERLS2UtSWtJUkZ5Z2lkcjd6anhhWm80eXBfeVlDenFZTEg0ZW9GQ0p1QmZRdmszSTRMTnNIbXp2eEtFR19YQ1FEYXg1Q0RCNHZacHhMcHlOcFozektSc2haLU10cU5BbUc5djlBLVBlUmtMNlJ1T3RCZHlLaFhTWk9kYjZPbUgtWFVNdEJobm5FSE9OV0Z4S0o4ZFJVMEl1OHp5TlFSandHSnZXMzV5UGJ0VVVUNGUwNnBKaHhzTldscDdDb096dFlUcGthQUJYOGZQWk1GazFhNlZKejFxMGhtMG1BZVRCUWI2VXpyYlRKc3QzN2lTNm85ZnRoQllOdFJ6clY5clF2RVNlRlU3OVJnd01MUUd3MWVscHFIUVJSaHZmakVrNUFqM2pfQzFnWXlZcC1ld2doWHFGV1cyTnRRaTFNdUxib0FUc3B3M2pjdWZvQXhnbmdZRWJ2aDdtUlhQdUNfYzNPMU9MQVVmX2RnZmIyNDhwcElUUFZWTXpnRHVZeGljY0dTMzhSSUR5dw?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 09:09:30 GMT",
+      "source": "Goal.com"
+    },
+    {
+      "title": "スペイン代表、W杯制覇。FIFA世界ランキング首位で飛躍の1年を締めくくる",
+      "link": "https://news.google.com/rss/articles/CBMikwRBVV95cUxQemJLVUtvUHRnVnY4dndyV0JkWWRBcDNkNG9halpWVlN3R2dES1VoLWd6cTAwMEdTUzNOQm1pejF6ZlBFY0E3SW1aOC02SkM3RC1ZNWRGYnpXSW8xOFZvTC1xUVNuR0lkekh3VGsycXowTExLLXYteVdfNzZ3d2pJY3ZweXhza2h5YVBJcUxobHVTMnRhMTdyVEVTWTVIaWw2enVHY0k4YXlQdTFYRkNHem9jSlF3cy1iWWxYOTN3VVhiNnllcUl5U3lSclFvOXRjaDZNeXB3WndVYzhNcFpwQTNvWEx6eWZ5bjFwN3Q2WVJFYjlQOXo0TkxFWFRMc3JjQnhRbVU1VmRUSTA2alZCb0RwT3ZjNHV2MjNPUkI1UjBleW41MXhHNVJucHh6bHg1TWlJcWtrN29PQkZ0ZHA2NFJObmExMkR3TnpKZHItWHhkcDdqMm9kNk1wZkdVYmxubFg2WnRUdTdUQWpmTGhONFM3dFp3TlNJVVpZOERtb3Y2ajFuWHU0SFFnbmJBQmY5RGZ0UHBGUE11blU0eVRoeEhya3EzeUtoNHNtcks3cExuZ1g4WXNYV2pHU3RQMHY5a0NoWExWbGNrbVVBNjF4TktuN2llcmdPbkxZVWt5dFdqZDczN0xVZU16RUZiZmRoejJTWXRMNHpJUUZKRk4yOVZtczdKVVFvS2VNVGVyVFMxYnM?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 12:10:47 GMT",
+      "source": "Goal.com"
+    },
+    {
+      "title": "【ワールドカップ】スペインの強さだけが際立った今大会 世界一でもなお未完成の、危うさを感じさせるチームの頂はどこにあるのか",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IMFdFbUl6WmhWNjF5SVR1SG5qNjBzYlkwUmkxb3pFclFRWjdfemdXUzRyc3haVU40VFZRXzdPdDlCakJKUkxNVHh4U2ZfdGFPVGF3QVphQ0dXd3M5bE9iMVBDTnRURDZwQ2FOV1lZak1udUtvaWFqNVZKNmJJU2c?oc=5",
+      "pubDate": "Tue, 21 Jul 2026 07:00:00 GMT",
+      "source": "webスポルティーバ"
+    },
+    {
+      "title": "ビヨンセやヘイリーも！ 「FIFAワールドカップ2026」決勝戦に来場した豪華セレブ17組",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9meWNWbWZBbFBYdWlQVm9kRlJma0Vjdzl1dWZIZWxQcDlPb3dKVGJnbTF3d1g5Mk1yaDBHRlFKNENObUdaN25YSnRiUGtOeDBzNmxRbGxpcEFLTndkdkdmLTZITUREdUNFYWI2ZkxLN1Y2eXk1RlFiOEVEVQ?oc=5",
+      "pubDate": "Tue, 21 Jul 2026 07:00:00 GMT",
+      "source": "ELLEgirl"
+    },
+    {
+      "title": "FIFAワールドカップ2026決勝 スペイン代表vsアルゼンチン代表丨日程・放送予定・ライブ配信・選手一覧・見どころ",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ0VMd1dhZVdONjU4N0NRdzVxSzBDMW44RnU0VDdmeUdzdlRMMHJTZG1rTmg3cjRqRnpJQWRXRi1Nam9qOHBfMlJJdmF5NEtoVEl3RTFreldObHkyNVRqd05fSzM3ZTdGYlljVzBJMFdOSFR6MnpIclRxSl9QTXA2cXViQQ?oc=5",
+      "pubDate": "Thu, 16 Jul 2026 07:00:00 GMT",
+      "source": "Olympics"
+    },
+    {
+      "title": "Latest photos: Team Spain at World Cup 2026",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTDNvX3lWcXpZdDJvMFZSbjR3OFNjajVhb1dpY3ZUTU1qSUV3UzdRUnU0eTBwXzVFNkI0SE5hOE1XemJMQm1WVk5Ed3dlX0pjNFJtbjgteDBoZ2MwMXdxU2RKbWY0ZDJuOC1oV3psaUpIR3JBNU1vaTJCLUZTSHFYS3pZN2JjbDVsUmtuRmdpcnliRFpWX0NNTHlTckpia2tZSWtoRWNCWFhRS214SUE?oc=5",
+      "pubDate": "Thu, 11 Jun 2026 07:00:00 GMT",
+      "source": "Reuters"
+    },
+    {
+      "title": "【試合速報】決勝 スペイン vs アルゼンチン｜7月20日（月）4:00｜FIFAワールドカップ（サッカーW杯）2026 北中米大会",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByMDhpWG9WTDNMdDM0QXRkWE9OaTkxd0toWXdOdTRjaXBNZlBleHQ3Z1lGaktMbDE4bWNObXV5bDhkUUE5ZVlDazFjS1o1RTlFaUxHeWd2UDY2Unl1VTRCSWZFQnVrNnhCS015dXhybw?oc=5",
+      "pubDate": "Sun, 19 Jul 2026 07:00:00 GMT",
+      "source": "テレビ東京"
+    },
+    {
+      "title": "スペイン vs イタリア : 決勝 をライブ 中継 | DAZN JP",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNEhYVVh5ekdwZHJkc1NrU01wTGxXTU5taDRNX2tjOWFORFAzclZfc3JSUGItU3VUUFJLam1oWHprNlB4NVdhS0lycmlTZlMyNktfZGFHeGcwWUJOdUNQbW0zcjRYSjBDY3kzcUl1eFdodkZhdjZrQXJ5cmJWV3luTWZrRE9wYkNSekp3ZQ?oc=5",
+      "pubDate": "Sun, 13 Dec 2026 16:00:00 GMT",
+      "source": "DAZN"
+    },
+    {
+      "title": "2026年FIFAランキングポイント獲得数：スペインが首位、イングランド2位、アルゼンチン4位",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JdktjVEJMU05Id2xQT0hFRUJ0bHNoLWoxVjRFX3FfOXZzNXV2UU94VGdLWkItZzMzclhvVTlGbFk4QWE3WGlZX3F0RUlCNE1RY0tfQkpjZw?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 07:29:00 GMT",
+      "source": "懂球帝"
+    },
+    {
+      "title": "2026年ワールドカップでの魔法のような瞬間：トーレスがスペイン国民に大きな喜びをもたらした。",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVjk4em9xczgyVENGLUhTNnpZUk9EVTc0M3o0RURvbkc4WWJNNUdRTURpWEtEbzNpaU5hLWNUVlJFNExxVWZKZngtZ0JvY2JfNkxWQ2VDT1lMRFV0cGhpek9VbnljV3N2OUUxNkx2dmZDZ20zUVg2ZDFYcURqQmFTMEtqZV9CT2s0T28tbWNiUUJWZm5BanBkZ2FpUWViSldVNWlyZDdoNUlOdm5OWnRwZjFoam1MME1wY3dleHFaVG4?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 03:27:48 GMT",
+      "source": "Vietnam.vn"
+    },
+    {
+      "title": "スペイン対アルゼンチン、ワールドカップ決勝の戦術的見どころ",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYnFfb2R1NVFXemJPSGxlbXgxUUlTV0ZHX0NyRFJJZENramNDTDRhMzRCSThjdHZmWjdoOVJMdURYZ0N1ZWFqaFRDLWN5WVItVGZhQWlsaDdLbElnTUZSTTBMcUxUcXYzemF1UHgzaHdZV3NvRXR3bm9vTkc2dFZzWXYwMlVjUWF0WXJBa0RrRC1xaDgtS3MzNVRQUnVXRWlvZkRDTlRVNGxiZ3pWVWJXM214eHc2OXBwSWh5WjRHVFhBOURINGc?oc=5",
+      "pubDate": "Sat, 18 Jul 2026 07:00:00 GMT",
+      "source": "FIFA"
+    },
+    {
+      "title": "スペインに続きアメリカでも…ネットフリックスが2030年＆2034年W杯の配信権獲得か",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UbFQ0Zy1tT3gyVjVSZ1RXY1c1WmxRN2ozTGtyZHgyR2lfQktuUTdoVVVOeVltTnh4RGZESGwyTTE0NUxnQTcyZkpuclZKN3pVZS1ualhfNTdDNjliWlZ3eGJCTmdPd0dFSDNZaU1VMA?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 08:00:00 GMT",
+      "source": "サッカーキング"
+    },
+    {
+      "title": "決勝 スペイン対アルゼンチン | FIFAワールドカップ2026",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYam5HQzMtdmRSZk1MWF84WjZVeVhNMWVYSHhSNzl5MUlTZ1lybkRoNzRfYVBsM1lidFdENkxUSzlYVFFuN0xhRUZXcHNEZ3A1c2hZQlA1VGJMWWdTX2pUdVVCOVRFdGl5N2RVZlZ3?oc=5",
+      "pubDate": "Sat, 11 Jul 2026 19:53:56 GMT",
+      "source": "NHK ONE"
+    },
+    {
+      "title": "サッカー日本代表のワールドカップ優勝にはスペイン化が必要？ 岩政大樹が指摘する「マネ」の落とし穴",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORTJJR2xBTzBnMklMb0lkdWVMTWVvRHlXaEttcUJpZlFWOTA1Y3NadWdFS3h5YTZUczdBZlpnTFM2WEJhVG05QWR5NnNCbjlVelVkTGdpT0NqclhTQjhRWHVSWllqRnhpQjdrWXVmV20yNkpXWWM0SUlFTV9hRUxWRg?oc=5",
+      "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "source": "webスポルティーバ"
+    }
+  ],
+  "worldcup": [
+    {
+      "title": "日程・結果│FIFAワールドカップ2026｜SAMURAI BLUE｜日本代表｜JFA.jp",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSdTY4TGFXUkZnS3NMaXF5ZmxNcFpDWUlRaUlwWGdjYUNoc2txc0JnbTJMSzJ0SXdZZ1Q1TnRPN3AxSjFVX0oxTTd6VHZrVzdmNENHRGU5VG9OVXJRY0ZYaVlQY3N2ellreVJ1cWZB?oc=5",
+      "pubDate": "Wed, 20 May 2026 04:12:32 GMT",
+      "source": "JFA"
+    },
+    {
+      "title": "メガスポーツ建築最前線！ FIFAワールドカップ2026を彩る全16スタジアム完全ガイド",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKWW94REhFVkpCUEdDNlh2cXd1R3pwdWpJYnYxOG1jdGg3bTFuaFkyV0RXb19LM0lreGFOQjItUVB4ck9UakZMRUgzbEFPZERyRUNCT0ZWVVZaWlp2dV9HM1dqZmZEUQ?oc=5",
+      "pubDate": "Wed, 17 Jun 2026 07:00:00 GMT",
+      "source": "TECTURE MAG"
+    },
+    {
+      "title": "「blue-ing!」で「Team Cam」FIFAワールドカップ2026未公開特別編集版を放映",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE03bGYyUWdYU3V6YnNuNDQtaEdmSnQzc1BDbEJvaE9VWHlWWkp3RzNlbUZIQk5BTEdaQm5mUnBjVEFyRUZVSzI2dg?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 06:16:20 GMT",
+      "source": "JFA"
+    },
+    {
+      "title": "サッカー日本代表 FIFAワールドカップ2026 「最高の景色」への挑戦 ONE CREATURE 2nd Leg",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPazA4Y0k3Y1RmVHlNdmRWWmk3eGwyY2hZbTV1WG0zZWVCRGEzZUczZHU0Njd4NTVaRFlQWGFJTzkwWjJia1FIdWM5dEVYak5tcnpQOFQ3N25LMWRiOTlNdVhxdVF4bnJrcDgzNE5sTTcwQzJ2a1E3Vlh6VjdmZUVOXzg1ZkxTVUZwV1E?oc=5",
+      "pubDate": "Tue, 13 Oct 2026 06:29:23 GMT",
+      "source": "東映株式会社"
+    },
+    {
+      "title": "サッカー日本代表FIFAワールドカップ2026 「最高の景色」への挑戦 ONE CREATURE 2nd Leg 2026年11月20日（金）公開決定！",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GaHdxWWlKTjFudGZrbXRuOGpvRlJpTUR2RFk5NTI5UUQwUTZ1RnlRaUpUSjNudnpBNEZEbzVzeUlGbk1xN21DdmlBSlVLQ0hOelFaSjluR3ZyQkZGNWROWGllelRYel90emYzYVRtQmhSWXg0?oc=5",
+      "pubDate": "Tue, 13 Oct 2026 06:29:23 GMT",
+      "source": "東映株式会社"
+    },
+    {
+      "title": "スポーツエコシステム推進協議会、FIFAワールドカップ2026を対象とした海外スポーツベッティングサイトに関する調査を実施",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QeUN2TWRrVFQ2N2M0QkEwY0R0dThEWjVTYTF3RFZyOFhvbENyaV9TZTdmYlZDWmJTd0lhMjZIX1QxNm91VWhJcE82WHUzNDltUHE5Zi1hc1p0LUc3djJQREdFUVdKLTFiVHdaS1BkWkc?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 09:30:00 GMT",
+      "source": "スポーツナビ"
+    },
+    {
+      "title": "大型スポーツ4大会すべてで観戦満足度が5割超、最高はW杯の64.7% - 電通調べ",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LZ0lVVENuVWNDVGhnM3dLQ1BIaFJ4a1otd1N2VHBORXZFekE1X015aldkNzBzZkk4X281T0ltRDRBN3Iyd2Nkck8yRFgxeHlLY3c3ZFJZYjM3STBmSjdIUWJ5eGZSaV84?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 07:33:18 GMT",
+      "source": "マイナビニュース"
+    },
+    {
+      "title": "驚異的な閉会式とハーフタイムショーが歴史を刻む",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU3JIQVdSeFVTdU4wY0FtN003akZYc3VhRG4tbnlQTEJJVGg4WVVIcUxuRW9wTThZTFhQZFNiSTNMR2lXYVhseE5Ua0ljVzJPYVhsTEpZMWJiV0xqMXhrR2pQekxYeG9QQjVabUhBSjBGUzMyS3EzQ1lRazRfSXl5d2RITmprMFpwSzRab21tOVAyWUplWGt5Rmt2V3VTdlBYa1UzN0lWdDJMWlNNalk0V2JxSGdsckNla0plZQ?oc=5",
+      "pubDate": "Sun, 19 Jul 2026 07:00:00 GMT",
+      "source": "FIFA"
+    },
+    {
+      "title": "【2026サッカー“バス”ニュース】「彼女に会いに行くみたい（笑）」ハーランドが南野拓実を見つけて突然ダッシュ！ 笑顔の抱擁に「人柄の良さが伝わる」",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaFluYTdXZjltSTIxQ0Z3d1lucmNsdGw5YVgtaVczb2pSYmFKN25wVjVMWFE4LU1hdzBQM19CbWFGYjFlWWIxR1o1SXBnTHJTMnR6QU96bEloTVRsMV9qWFc5RzFyejJMdFgxczc4NC1zaGFRQWdrSmI2eEpCRXpBU0c0UWpfVi1wMTMtbFpKZ1FoRl95eDdVdEtBWm5sYjlteG0xenhVSEdJSkotRVlVMVFR?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 08:23:37 GMT",
+      "source": "Sporting News JP"
+    },
+    {
+      "title": "2026年FIFAランキングポイント獲得数：スペインが首位、イングランド2位、アルゼンチン4位",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JdktjVEJMU05Id2xQT0hFRUJ0bHNoLWoxVjRFX3FfOXZzNXV2UU94VGdLWkItZzMzclhvVTlGbFk4QWE3WGlZX3F0RUlCNE1RY0tfQkpjZw?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 07:29:00 GMT",
+      "source": "懂球帝"
+    },
+    {
+      "title": "「SAMURAI BLUE 2026 展」12月29日よりblue-ing!で開催…森保一監督の功績をたどる特別企画も展示",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5IR2o0YkJMc0hKSEVtcVB0aVZoa1pGZm13VVFYQmFENUtHakk3dkpZeWZkMGVBNUtXYnl0TUwtdjAyRnlvR0tZYUJuUFdadURxRnZEMXRBb2gybmlvOTFBaE5EMW01elBSeW9wdXJlQVRPRlA4R0Q0?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 06:30:48 GMT",
+      "source": "サッカーキング"
+    },
+    {
+      "title": "2026年ワールドカップでの魔法のような瞬間：トーレスがスペイン国民に大きな喜びをもたらした。",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVjk4em9xczgyVENGLUhTNnpZUk9EVTc0M3o0RURvbkc4WWJNNUdRTURpWEtEbzNpaU5hLWNUVlJFNExxVWZKZngtZ0JvY2JfNkxWQ2VDT1lMRFV0cGhpek9VbnljV3N2OUUxNkx2dmZDZ20zUVg2ZDFYcURqQmFTMEtqZV9CT2s0T28tbWNiUUJWZm5BanBkZ2FpUWViSldVNWlyZDdoNUlOdm5OWnRwZjFoam1MME1wY3dleHFaVG4?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 03:27:48 GMT",
+      "source": "Vietnam.vn"
+    },
+    {
+      "title": "最も輝いたのは？ 日本代表、2026年活躍度ランキング4位。かつての課題を克服！W杯でもプレミアでも輝いた若き守護神",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ScURTQnltVElGUnVpd2pwalVhTFl6M1FoeFVtWlh5UzVvS2tQYnlVa0lHaVhmLTZJNEVJemg1Wng5UU1MMXZNbDlpR1hla3dYZWUxeng1cklUcUxCZHJ1NlJBQUxBVVZiVmNSNi1NekhvN2drQTZ1UWdiVlo4dDA?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 03:00:30 GMT",
+      "source": "Yahoo!ニュース"
+    },
+    {
+      "title": "SoftBank ウインターカップ2026 1回戦の見どころを今すぐ観戦 | DAZN JP",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcTJxdFpxVFVzVVkwaE43NGFUTXV0R0cwZnA5UnN6T05xcC1WazJLVmNCRzNmb0N2TVZxR0Q4UXJqczV4Q1NSWHNCMmZ5Y0cyLXE3RU5UVmNFaVpYeF9TU1NkMGx0V2UyVGp3RTBnMXRuMno0OC1yX0piZ3VhZTBDa2JOY1Rtb1JuRHM2eWI0dWh1U0dXM2JiNGcwMA?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 00:00:00 GMT",
+      "source": "DAZN"
+    },
+    {
+      "title": "FIFA U-17ワールドカップ2026｜日程・放送予定・出場チーム・開始時間・試合結果・順位表",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ3d1UUtFTlhWUW5iNE5pRjh1c3M5NU5EY1NTVC00UWtueVZGRTI4cjE5N3E4TnRDU3pGTk9WclMwbXFWMVQ3bTdMak80SnVLV2t4UTBBUGF4Wm9jeXkzX19rY1p4ZVItUERtQjhBVHY5VXRacnZLWFJfQVI1aURfT1ZMd18xNzdnaHFUc2lXVVYyTS1BWTJPM3piZGFNR05BOG8yTUNYRm5lUHNhSHo5b2IyZnpPOU12WUJHZU96a2R1aWQ0ZzdN?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 08:00:00 GMT",
+      "source": "DAZN"
+    }
+  ]
 }
